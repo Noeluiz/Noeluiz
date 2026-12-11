@@ -46,12 +46,6 @@ Desenvolvedor com foco em **Front-end, interfaces interativas e experiências di
 
 > Tecnologias utilizadas em projetos e ferramentas em diferentes níveis de familiaridade.
 
-## 📊 GitHub activity
-
-<div align="center">
-<img width="85%" src="https://github-readme-activity-graph.vercel.app/graph?username=Noeluiz&bg_color=0d1117&color=a5b4fc&line=818cf8&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity" />
-</div>
-
 ## 🤝 Let's connect
 
 <div align="center">
