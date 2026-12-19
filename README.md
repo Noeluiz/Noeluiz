@@ -1,61 +1,61 @@
-<div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:4338ca,100:2563eb&height=165&section=header&text=No%C3%A9%20Luiz&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Front-end%20%7C%20Creative%20Development&descAlignY=66&descSize=16" alt="Noé Luiz" />
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1100&color=818CF8&center=true&vCenter=true&width=500&height=35&lines=Front-end+Development;Creative+Web+Experiences;GSAP+%26+Three.js;Game+Development" alt="Creative development" />
-</div>
+<img width="100%" src="./assets/materia-banner.svg" alt="Noé Luiz — Front-end Developer | Development &amp; Creative Web" />
 
-## 👋 Sobre mim
+## Sobre mim
 
-**Desenvolvedor Front-end | Creative Developer**
+Sou desenvolvedor com foco em Front-end, interfaces responsivas e experiências web interativas. Minha base é HTML, CSS e JavaScript, e venho aprofundando meus conhecimentos em desenvolvimento Full Stack, APIs e bancos de dados.
 
-Desenvolvo interfaces responsivas, landing pages e experiências web interativas, combinando programação, design, animações e 3D. Também trabalho com desenvolvimento de jogos no Roblox Studio e exploro soluções de back-end e bancos de dados.
+Gosto de unir design e programação para criar soluções que resolvam problemas reais, com atenção à usabilidade, acessibilidade e qualidade.
 
-Busco oportunidades na área de tecnologia para contribuir com projetos reais e evoluir profissionalmente.
+## Projeto em destaque
 
-## 🛠️ Linguagens e tecnologias
+[![EspaçoLivre — catálogo de espaços para eventos](https://github.com/Noeluiz/espaco-livre/raw/main/docs/screenshots/home-desktop.webp)](https://github.com/Noeluiz/espaco-livre)
 
-### Front-end
+### [EspaçoLivre](https://github.com/Noeluiz/espaco-livre)
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs&theme=dark" height="42" alt="HTML, CSS, JavaScript, React, Next.js" />
+Sistema Full Stack de gestão de espaços para eventos, com catálogo público, reservas, calendário de disponibilidade, painel administrativo e controle financeiro.
 
-HTML · CSS · JavaScript · React · Next.js
+**Next.js · TypeScript · PostgreSQL · Tailwind CSS · Docker**
 
-### Animações e 3D
+Projeto de portfólio desenvolvido com assistência de IA, documentação técnica e 178 cenários automatizados aprovados na revisão final registrada. Demonstração local com dados fictícios.
 
-<img src="https://cdn.simpleicons.org/gsap/88CE02" width="42" height="42" alt="GSAP" /> &nbsp; <img src="https://skillicons.dev/icons?i=threejs&theme=dark" height="42" alt="Three.js" />
+[Ver código e documentação](https://github.com/Noeluiz/espaco-livre) · [Arquitetura](https://github.com/Noeluiz/espaco-livre/blob/main/docs/ARCHITECTURE.md)
 
-GSAP · Three.js
+## Tecnologias
+
+### Base de desenvolvimento
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python&theme=dark" height="42" alt="HTML, CSS, JavaScript e Python" />
+
+HTML · CSS · JavaScript · Python
+
+### Front-end em aprofundamento
+
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind&theme=dark" height="42" alt="TypeScript, React, Next.js e Tailwind CSS" />
+
+TypeScript · React · Next.js · Tailwind CSS
+
+### Animações e experiências interativas
+
+<img src="https://cdn.simpleicons.org/gsap/88CE02" width="42" height="42" alt="GSAP" /> &nbsp; <img src="https://skillicons.dev/icons?i=threejs&theme=dark" height="42" alt="Three.js" /> &nbsp; <img src="https://img.shields.io/badge/WebGL-171816?style=for-the-badge&logo=webgl&logoColor=A4B58B" alt="WebGL" />
+
+GSAP · Three.js · WebGL
 
 ### Back-end e bancos de dados
 
-<img src="https://skillicons.dev/icons?i=nodejs,postgres&theme=dark" height="42" alt="Node.js, PostgreSQL" /> &nbsp; <img src="https://img.shields.io/badge/Neon-0d1117?style=for-the-badge&logo=neon&logoColor=00E599" alt="Neon" />
+<img src="https://skillicons.dev/icons?i=nodejs,postgres,fastapi&theme=dark" height="42" alt="Node.js, PostgreSQL e FastAPI" /> &nbsp; <img src="https://img.shields.io/badge/Drizzle%20ORM-171816?style=for-the-badge&logo=drizzle&logoColor=A4B58B" alt="Drizzle ORM" />
 
-Node.js · PostgreSQL · Neon
+Node.js · PostgreSQL · FastAPI · Drizzle ORM
 
-### Desenvolvimento de jogos
+### Ferramentas e qualidade
 
-<img src="https://img.shields.io/badge/Roblox%20Studio-0d1117?style=for-the-badge&logo=robloxstudio&logoColor=00A2FF" alt="Roblox Studio" /> <img src="https://img.shields.io/badge/Luau-0d1117?style=for-the-badge&logo=luau&logoColor=00A2FF" alt="Luau" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,figma,vscode&theme=dark" height="42" alt="Git, GitHub, Docker, Figma e VS Code" /> &nbsp; <img src="https://img.shields.io/badge/Playwright-171816?style=for-the-badge&logoColor=A4B58B" alt="Playwright" /> <img src="https://img.shields.io/badge/Vitest-171816?style=for-the-badge&logo=vitest&logoColor=A4B58B" alt="Vitest" />
 
-Roblox Studio · Luau
+Git · GitHub · Docker · Figma · VS Code · Playwright · Vitest
 
-### Ferramentas
+> As tecnologias acima representam minha base pessoal, conhecimentos em aprofundamento e ferramentas exploradas em projetos com assistência de IA. Não implicam domínio independente de todas as ferramentas.
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma,blender&theme=dark" height="42" alt="Git, GitHub, VS Code, Docker, Figma, Blender" />
+## Contato
 
-Git · GitHub · VS Code · Docker · Figma · Blender
+Aberto a oportunidades em desenvolvimento web, especialmente Front-end.
 
-> Tecnologias e ferramentas com diferentes níveis de familiaridade.
-
-## 🎯 Áreas de interesse
-
-- Desenvolvimento Front-end e UI/UX
-- Animações web e experiências 3D
-- Aplicações web e integração com bancos de dados
-- Desenvolvimento de jogos e sistemas interativos
-
-## 📫 Contato
-
-**Aberto a oportunidades na área de tecnologia, especialmente Front-end Júnior.**
-
-[![Email](https://img.shields.io/badge/Email-4338CA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devstudiolab.tech@gmail.com)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:4338ca,100:2563eb&height=65&section=footer" alt="" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-A4B58B?style=for-the-badge&logo=linkedin&logoColor=171816)](https://www.linkedin.com/in/noe-luiz-04b06b3b1/)
