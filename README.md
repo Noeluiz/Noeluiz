@@ -44,8 +44,6 @@ Sistema de gestão de espaços para eventos, com catálogo público, reservas, c
 
 **Next.js · TypeScript · PostgreSQL · Tailwind CSS · Docker**
 
-<a href="https://github.com/Noeluiz/espaco-livre"><img width="600" src="https://github.com/Noeluiz/espaco-livre/raw/main/docs/screenshots/home-desktop.webp" alt="Tela inicial do EspaçoLivre" /></a>
-
 [Ver projeto e documentação](https://github.com/Noeluiz/espaco-livre)
 
 ## Contato
